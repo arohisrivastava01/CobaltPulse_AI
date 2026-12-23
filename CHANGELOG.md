@@ -101,3 +101,4 @@
 - refactor: documented verification steps (quality milestone 100)
 - perf: validated streaming lifecycle (quality milestone 101)
 - test: hardened conversation persistence (quality milestone 102)
+- docs: refined responsive breakpoints (quality milestone 103)
