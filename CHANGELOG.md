@@ -12,3 +12,4 @@
 - feat: document folders and color tags (quality milestone 11)
 - feat: document slash commands and templates (quality milestone 12)
 - feat: document prompt editing and branching (quality milestone 13)
+- feat: document regeneration and tone controls (quality milestone 14)
