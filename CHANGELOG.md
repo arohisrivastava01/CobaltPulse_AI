@@ -74,3 +74,4 @@
 - feat: verified build output (quality milestone 73)
 - fix: prepared deployment metadata (quality milestone 74)
 - style: improved keyboard handling (quality milestone 75)
+- refactor: refined focus rings (quality milestone 76)
