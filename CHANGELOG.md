@@ -47,3 +47,4 @@
 - test: polished drawer transitions (quality milestone 46)
 - docs: cleaned export workflow (quality milestone 47)
 - chore: normalized theme tokens (quality milestone 48)
+- feat: improved attachment previews (quality milestone 49)
