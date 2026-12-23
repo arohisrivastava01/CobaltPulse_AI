@@ -93,3 +93,4 @@
 - refactor: documented API contract (quality milestone 92)
 - perf: verified build output (quality milestone 93)
 - test: prepared deployment metadata (quality milestone 94)
+- docs: improved keyboard handling (quality milestone 95)
