@@ -16,3 +16,4 @@
 - feat: document follow-up suggestions (quality milestone 15)
 - feat: document token and cost estimation (quality milestone 16)
 - feat: document keyboard shortcut palette (quality milestone 17)
+- feat: document chat export formats (quality milestone 18)
