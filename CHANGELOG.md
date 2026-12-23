@@ -50,3 +50,4 @@
 - feat: improved attachment previews (quality milestone 49)
 - fix: tuned toast timing (quality milestone 50)
 - style: checked mobile layout (quality milestone 51)
+- refactor: documented API contract (quality milestone 52)
