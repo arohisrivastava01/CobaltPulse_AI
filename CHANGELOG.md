@@ -82,3 +82,4 @@
 - feat: validated streaming lifecycle (quality milestone 81)
 - fix: hardened conversation persistence (quality milestone 82)
 - style: refined responsive breakpoints (quality milestone 83)
+- refactor: optimized message rendering (quality milestone 84)
