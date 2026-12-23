@@ -10,3 +10,4 @@
 - feat: document live artifact preview (quality milestone 9)
 - feat: document multi-conversation sidebar (quality milestone 10)
 - feat: document folders and color tags (quality milestone 11)
+- feat: document slash commands and templates (quality milestone 12)
