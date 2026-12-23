@@ -77,3 +77,4 @@
 - refactor: refined focus rings (quality milestone 76)
 - perf: optimized local state updates (quality milestone 77)
 - test: expanded error messaging (quality milestone 78)
+- docs: checked print view (quality milestone 79)
