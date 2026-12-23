@@ -52,3 +52,4 @@
 - style: checked mobile layout (quality milestone 51)
 - refactor: documented API contract (quality milestone 52)
 - perf: verified build output (quality milestone 53)
+- test: prepared deployment metadata (quality milestone 54)
