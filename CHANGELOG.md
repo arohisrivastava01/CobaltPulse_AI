@@ -49,3 +49,4 @@
 - chore: normalized theme tokens (quality milestone 48)
 - feat: improved attachment previews (quality milestone 49)
 - fix: tuned toast timing (quality milestone 50)
+- style: checked mobile layout (quality milestone 51)
