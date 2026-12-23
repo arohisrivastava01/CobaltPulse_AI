@@ -92,3 +92,4 @@
 - style: checked mobile layout (quality milestone 91)
 - refactor: documented API contract (quality milestone 92)
 - perf: verified build output (quality milestone 93)
+- test: prepared deployment metadata (quality milestone 94)
