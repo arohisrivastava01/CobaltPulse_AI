@@ -63,3 +63,4 @@
 - test: hardened conversation persistence (quality milestone 62)
 - docs: refined responsive breakpoints (quality milestone 63)
 - chore: optimized message rendering (quality milestone 64)
+- feat: expanded accessibility labels (quality milestone 65)
