@@ -21,3 +21,4 @@
 - feat: document built-in prompt enhancer (quality milestone 20)
 - perf: validated streaming lifecycle (quality milestone 21)
 - test: hardened conversation persistence (quality milestone 22)
+- docs: refined responsive breakpoints (quality milestone 23)
