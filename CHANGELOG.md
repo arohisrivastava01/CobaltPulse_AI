@@ -24,3 +24,4 @@
 - docs: refined responsive breakpoints (quality milestone 23)
 - chore: optimized message rendering (quality milestone 24)
 - feat: expanded accessibility labels (quality milestone 25)
+- fix: polished drawer transitions (quality milestone 26)
