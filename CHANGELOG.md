@@ -79,3 +79,4 @@
 - test: expanded error messaging (quality milestone 78)
 - docs: checked print view (quality milestone 79)
 - chore: documented verification steps (quality milestone 80)
+- feat: validated streaming lifecycle (quality milestone 81)
