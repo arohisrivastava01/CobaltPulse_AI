@@ -56,3 +56,4 @@
 - docs: improved keyboard handling (quality milestone 55)
 - chore: refined focus rings (quality milestone 56)
 - feat: optimized local state updates (quality milestone 57)
+- fix: expanded error messaging (quality milestone 58)
