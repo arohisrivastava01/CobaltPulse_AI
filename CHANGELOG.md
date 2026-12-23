@@ -71,3 +71,4 @@
 - test: tuned toast timing (quality milestone 70)
 - docs: checked mobile layout (quality milestone 71)
 - chore: documented API contract (quality milestone 72)
+- feat: verified build output (quality milestone 73)
