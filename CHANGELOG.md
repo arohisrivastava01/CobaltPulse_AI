@@ -22,3 +22,4 @@
 - perf: validated streaming lifecycle (quality milestone 21)
 - test: hardened conversation persistence (quality milestone 22)
 - docs: refined responsive breakpoints (quality milestone 23)
+- chore: optimized message rendering (quality milestone 24)
