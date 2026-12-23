@@ -37,3 +37,4 @@
 - refactor: refined focus rings (quality milestone 36)
 - perf: optimized local state updates (quality milestone 37)
 - test: expanded error messaging (quality milestone 38)
+- docs: checked print view (quality milestone 39)
