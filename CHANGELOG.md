@@ -18,3 +18,4 @@
 - feat: document keyboard shortcut palette (quality milestone 17)
 - feat: document chat export formats (quality milestone 18)
 - feat: document theme mode switching (quality milestone 19)
+- feat: document built-in prompt enhancer (quality milestone 20)
