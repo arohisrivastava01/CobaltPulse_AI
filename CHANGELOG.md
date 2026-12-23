@@ -76,3 +76,4 @@
 - style: improved keyboard handling (quality milestone 75)
 - refactor: refined focus rings (quality milestone 76)
 - perf: optimized local state updates (quality milestone 77)
+- test: expanded error messaging (quality milestone 78)
