@@ -41,3 +41,4 @@
 - chore: documented verification steps (quality milestone 40)
 - feat: validated streaming lifecycle (quality milestone 41)
 - fix: hardened conversation persistence (quality milestone 42)
+- style: refined responsive breakpoints (quality milestone 43)
