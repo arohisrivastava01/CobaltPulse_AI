@@ -4,3 +4,4 @@
 - feat: document thinking depth controls (quality milestone 3)
 - feat: document Google Search grounding (quality milestone 4)
 - feat: document multimodal attachment handling (quality milestone 5)
+- feat: document voice input and playback (quality milestone 6)
