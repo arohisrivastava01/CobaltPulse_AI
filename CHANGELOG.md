@@ -25,3 +25,4 @@
 - chore: optimized message rendering (quality milestone 24)
 - feat: expanded accessibility labels (quality milestone 25)
 - fix: polished drawer transitions (quality milestone 26)
+- style: cleaned export workflow (quality milestone 27)
