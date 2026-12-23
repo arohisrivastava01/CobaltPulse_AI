@@ -59,3 +59,4 @@
 - fix: expanded error messaging (quality milestone 58)
 - style: checked print view (quality milestone 59)
 - refactor: documented verification steps (quality milestone 60)
+- perf: validated streaming lifecycle (quality milestone 61)
