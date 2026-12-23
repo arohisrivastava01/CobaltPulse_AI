@@ -14,3 +14,4 @@
 - feat: document prompt editing and branching (quality milestone 13)
 - feat: document regeneration and tone controls (quality milestone 14)
 - feat: document follow-up suggestions (quality milestone 15)
+- feat: document token and cost estimation (quality milestone 16)
