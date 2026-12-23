@@ -70,3 +70,4 @@
 - perf: improved attachment previews (quality milestone 69)
 - test: tuned toast timing (quality milestone 70)
 - docs: checked mobile layout (quality milestone 71)
+- chore: documented API contract (quality milestone 72)
