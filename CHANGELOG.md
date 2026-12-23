@@ -8,3 +8,4 @@
 - feat: document custom AI personas (quality milestone 7)
 - feat: document markdown and code rendering (quality milestone 8)
 - feat: document live artifact preview (quality milestone 9)
+- feat: document multi-conversation sidebar (quality milestone 10)
