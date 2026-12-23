@@ -66,3 +66,4 @@
 - feat: expanded accessibility labels (quality milestone 65)
 - fix: polished drawer transitions (quality milestone 66)
 - style: cleaned export workflow (quality milestone 67)
+- refactor: normalized theme tokens (quality milestone 68)
