@@ -69,3 +69,4 @@
 - refactor: normalized theme tokens (quality milestone 68)
 - perf: improved attachment previews (quality milestone 69)
 - test: tuned toast timing (quality milestone 70)
+- docs: checked mobile layout (quality milestone 71)
