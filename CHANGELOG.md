@@ -17,3 +17,4 @@
 - feat: document token and cost estimation (quality milestone 16)
 - feat: document keyboard shortcut palette (quality milestone 17)
 - feat: document chat export formats (quality milestone 18)
+- feat: document theme mode switching (quality milestone 19)
