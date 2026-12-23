@@ -60,3 +60,4 @@
 - style: checked print view (quality milestone 59)
 - refactor: documented verification steps (quality milestone 60)
 - perf: validated streaming lifecycle (quality milestone 61)
+- test: hardened conversation persistence (quality milestone 62)
