@@ -65,3 +65,4 @@
 - chore: optimized message rendering (quality milestone 64)
 - feat: expanded accessibility labels (quality milestone 65)
 - fix: polished drawer transitions (quality milestone 66)
+- style: cleaned export workflow (quality milestone 67)
