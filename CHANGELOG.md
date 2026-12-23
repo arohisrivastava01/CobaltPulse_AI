@@ -7,3 +7,4 @@
 - feat: document voice input and playback (quality milestone 6)
 - feat: document custom AI personas (quality milestone 7)
 - feat: document markdown and code rendering (quality milestone 8)
+- feat: document live artifact preview (quality milestone 9)
