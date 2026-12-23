@@ -33,3 +33,4 @@
 - chore: documented API contract (quality milestone 32)
 - feat: verified build output (quality milestone 33)
 - fix: prepared deployment metadata (quality milestone 34)
+- style: improved keyboard handling (quality milestone 35)
