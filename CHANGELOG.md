@@ -108,3 +108,4 @@
 - style: cleaned export workflow (quality milestone 107)
 - refactor: normalized theme tokens (quality milestone 108)
 - perf: improved attachment previews (quality milestone 109)
+- test: tuned toast timing (quality milestone 110)
