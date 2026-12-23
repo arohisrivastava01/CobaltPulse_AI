@@ -90,3 +90,4 @@
 - feat: improved attachment previews (quality milestone 89)
 - fix: tuned toast timing (quality milestone 90)
 - style: checked mobile layout (quality milestone 91)
+- refactor: documented API contract (quality milestone 92)
