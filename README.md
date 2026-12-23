@@ -57,3 +57,7 @@ npm start
 2. Set `GEMINI_API_KEY` in Project Settings > Environment Variables.
 3. Keep the root directory as the repository root.
 4. Deploy. `vercel.json` builds both the Vite client and Express serverless API.
+
+## Verification
+
+Run `npm run build` before deployment and verify that the output is written to `client/dist`.
