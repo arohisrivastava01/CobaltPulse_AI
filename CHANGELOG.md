@@ -19,3 +19,4 @@
 - feat: document chat export formats (quality milestone 18)
 - feat: document theme mode switching (quality milestone 19)
 - feat: document built-in prompt enhancer (quality milestone 20)
+- perf: validated streaming lifecycle (quality milestone 21)
