@@ -84,3 +84,4 @@
 - style: refined responsive breakpoints (quality milestone 83)
 - refactor: optimized message rendering (quality milestone 84)
 - perf: expanded accessibility labels (quality milestone 85)
+- test: polished drawer transitions (quality milestone 86)
