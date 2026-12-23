@@ -97,3 +97,4 @@
 - chore: refined focus rings (quality milestone 96)
 - feat: optimized local state updates (quality milestone 97)
 - fix: expanded error messaging (quality milestone 98)
+- style: checked print view (quality milestone 99)
