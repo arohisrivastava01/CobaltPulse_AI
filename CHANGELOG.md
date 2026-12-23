@@ -45,3 +45,4 @@
 - refactor: optimized message rendering (quality milestone 44)
 - perf: expanded accessibility labels (quality milestone 45)
 - test: polished drawer transitions (quality milestone 46)
+- docs: cleaned export workflow (quality milestone 47)
