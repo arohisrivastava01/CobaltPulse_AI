@@ -80,3 +80,4 @@
 - docs: checked print view (quality milestone 79)
 - chore: documented verification steps (quality milestone 80)
 - feat: validated streaming lifecycle (quality milestone 81)
+- fix: hardened conversation persistence (quality milestone 82)
