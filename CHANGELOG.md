@@ -35,3 +35,4 @@
 - fix: prepared deployment metadata (quality milestone 34)
 - style: improved keyboard handling (quality milestone 35)
 - refactor: refined focus rings (quality milestone 36)
+- perf: optimized local state updates (quality milestone 37)
