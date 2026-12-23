@@ -86,3 +86,4 @@
 - perf: expanded accessibility labels (quality milestone 85)
 - test: polished drawer transitions (quality milestone 86)
 - docs: cleaned export workflow (quality milestone 87)
+- chore: normalized theme tokens (quality milestone 88)
