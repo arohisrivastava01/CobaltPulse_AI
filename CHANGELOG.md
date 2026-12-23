@@ -27,3 +27,4 @@
 - fix: polished drawer transitions (quality milestone 26)
 - style: cleaned export workflow (quality milestone 27)
 - refactor: normalized theme tokens (quality milestone 28)
+- perf: improved attachment previews (quality milestone 29)
