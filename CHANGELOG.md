@@ -112,3 +112,4 @@
 - docs: checked mobile layout (quality milestone 111)
 - chore: documented API contract (quality milestone 112)
 - feat: verified build output (quality milestone 113)
+- fix: prepared deployment metadata (quality milestone 114)
