@@ -94,3 +94,4 @@
 - perf: verified build output (quality milestone 93)
 - test: prepared deployment metadata (quality milestone 94)
 - docs: improved keyboard handling (quality milestone 95)
+- chore: refined focus rings (quality milestone 96)
