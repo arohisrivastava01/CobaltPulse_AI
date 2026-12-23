@@ -107,3 +107,4 @@
 - fix: polished drawer transitions (quality milestone 106)
 - style: cleaned export workflow (quality milestone 107)
 - refactor: normalized theme tokens (quality milestone 108)
+- perf: improved attachment previews (quality milestone 109)
